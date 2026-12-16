@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clatch WebView links</title>
+<style>
+  :root { --fg:#1d1d1f; --muted:#6b6b70; --accent:#8e2457; --line:#e6e6ea; --bg:#fff; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:16px; font:16px/1.35 -apple-system, Roboto, sans-serif; color:var(--fg); background:var(--bg); }
+  h1 { font-size:20px; margin:0 0 4px; }
+  .sub { color:var(--muted); font-size:13px; margin:0 0 8px; }
+  h2 { font-size:17px; margin:24px 0 4px; }
+  .hint { color:var(--muted); font-size:13px; margin:0 0 6px; }
+  a.l { display:block; padding:10px 0; border-bottom:1px solid var(--line); text-decoration:none; }
+  a.l b { display:block; color:var(--accent); font-weight:500; }
+  a.l code { display:block; color:var(--muted); font:13px/1.3 ui-monospace, Menlo, monospace; word-break:break-all; margin-top:2px; }
+  iframe { width:100%; height:80px; border:1px dashed var(--muted); margin-top:6px; }
+</style>
+</head>
+<body>
+<h1>Clatch: переходы из WebView</h1>
+<p class="sub">CLATCH-4236. Тап по ссылке <code>clatch://</code> должен закрыть WebView и открыть экран. Ссылки из блока «Страница останется открытой» должны оставить на этой странице. https-ссылки открываются в WebView.</p>
+
+<h2>Главная и календарь</h2>
+<a class="l" href="clatch://calendar"><b>Календарь</b><code>clatch://calendar</code></a>
+<a class="l" href="clatch://symptoms"><b>Дневник</b><code>clatch://symptoms</code></a>
+<a class="l" href="clatch://main"><b>Главная</b><code>clatch://main</code></a>
+<a class="l" href="clatch://calendar-logger"><b>Отметить месячные</b><code>clatch://calendar-logger</code></a>
+<a class="l" href="clatch://diary-settings"><b>Настройки дневника</b><code>clatch://diary-settings</code></a>
+<a class="l" href="clatch://analytics"><b>Аналитика</b><code>clatch://analytics</code></a>
+<a class="l" href="clatch://analytics/history-cycle"><b>История циклов</b><code>clatch://analytics/history-cycle</code></a>
+<a class="l" href="clatch://story/140"><b>История</b><code>clatch://story/140</code></a>
+<a class="l" href="clatch://2048"><b>Игра 2048</b><code>clatch://2048</code></a>
+<a class="l" href="clatch://feedback"><b>Оценка приложения</b><code>clatch://feedback</code></a>
+
+<h2>Статьи и комментарии</h2>
+<a class="l" href="clatch://longreads/feed"><b>Все статьи</b><code>clatch://longreads/feed</code></a>
+<a class="l" href="clatch://longreads/favorites"><b>Избранное</b><code>clatch://longreads/favorites</code></a>
+<a class="l" href="clatch://longreads/author/JackKirby"><b>Статьи автора</b><code>clatch://longreads/author/JackKirby</code></a>
+<a class="l" href="clatch://longreads/article/77396"><b>Статья</b><code>clatch://longreads/article/77396</code></a>
+<a class="l" href="clatch://longreads/article/77396/comments"><b>Все комментарии к статье</b><code>clatch://longreads/article/77396/comments</code></a>
+<a class="l" href="clatch://longreads/article/77396/comments?focusCommentId=123"><b>Комментарий к статье</b><code>clatch://longreads/article/77396/comments?focusCommentId=123</code></a>
+<a class="l" href="clatch://longreads/article/77396/comments?focusCommentId=123&amp;parentCommentId=456"><b>Ответ на комментарий</b><code>clatch://longreads/article/77396/comments?focusCommentId=123&amp;parentCommentId=456</code></a>
+<a class="l" href="clatch://longreads/article/999999999"><b>Проверить недоступную статью</b><code>clatch://longreads/article/999999999</code></a>
+
+<h2>Профиль и настройки</h2>
+<a class="l" href="clatch://settings"><b>Профиль</b><code>clatch://settings</code></a>
+<a class="l" href="clatch://settings/profile"><b>Личные данные</b><code>clatch://settings/profile</code></a>
+<a class="l" href="clatch://settings/settings-app"><b>Настройки приложения</b><code>clatch://settings/settings-app</code></a>
+<a class="l" href="clatch://settings/settings-calendar"><b>Настройки календаря</b><code>clatch://settings/settings-calendar</code></a>
+<a class="l" href="clatch://settings/settings-menstruation"><b>Длительность месячных</b><code>clatch://settings/settings-menstruation</code></a>
+<a class="l" href="clatch://settings/settings-cycle"><b>Длительность цикла</b><code>clatch://settings/settings-cycle</code></a>
+<a class="l" href="clatch://settings/analytics"><b>Аналитика в профиле</b><code>clatch://settings/analytics</code></a>
+<a class="l" href="clatch://settings/about_app"><b>О приложении</b><code>clatch://settings/about_app</code></a>
+<a class="l" href="clatch://settings/local-auth-initial"><b>Включение защиты входа</b><code>clatch://settings/local-auth-initial</code></a>
+<a class="l" href="clatch://settings/local-auth-settings"><b>Настройки защиты входа</b><code>clatch://settings/local-auth-settings</code></a>
+
+<h2>Близкие люди</h2>
+<a class="l" href="clatch://settings/sharing"><b>Доступ к циклу</b><code>clatch://settings/sharing</code></a>
+<a class="l" href="clatch://settings/sharing/code-generator"><b>Создать код доступа</b><code>clatch://settings/sharing/code-generator</code></a>
+<a class="l" href="clatch://settings/sharing/accept-code"><b>Ввести код доступа</b><code>clatch://settings/sharing/accept-code</code></a>
+<a class="l" href="clatch://settings/notifications/sharing/sample"><b>Уведомления близкого</b><code>clatch://settings/notifications/sharing/sample</code></a>
+<a class="l" href="clatch://settings/notifications/sharing/sample/type/remindMenstruation"><b>Начало месячных</b><code>clatch://settings/notifications/sharing/sample/type/remindMenstruation</code></a>
+<a class="l" href="clatch://settings/notifications/sharing/sample/type/remindOvulation"><b>Овуляция</b><code>clatch://settings/notifications/sharing/sample/type/remindOvulation</code></a>
+<a class="l" href="clatch://settings/notifications/sharing/sample/type/symptoms"><b>Записи в дневнике</b><code>clatch://settings/notifications/sharing/sample/type/symptoms</code></a>
+
+<h2>Уведомления</h2>
+<a class="l" href="clatch://settings/notifications"><b>Все уведомления</b><code>clatch://settings/notifications</code></a>
+<a class="l" href="clatch://settings/notifications/comments"><b>Комментарии</b><code>clatch://settings/notifications/comments</code></a>
+<a class="l" href="clatch://settings/notifications/menstruation"><b>Месячные</b><code>clatch://settings/notifications/menstruation</code></a>
+<a class="l" href="clatch://settings/notifications/delay"><b>Задержка</b><code>clatch://settings/notifications/delay</code></a>
+<a class="l" href="clatch://settings/notifications/ovulation"><b>Овуляция</b><code>clatch://settings/notifications/ovulation</code></a>
+<a class="l" href="clatch://settings/notifications/symptoms"><b>Дневник</b><code>clatch://settings/notifications/symptoms</code></a>
+<a class="l" href="clatch://settings/notifications/water"><b>Вода</b><code>clatch://settings/notifications/water</code></a>
+<a class="l" href="clatch://settings/notifications/add-pill"><b>Добавить напоминание о таблетке</b><code>clatch://settings/notifications/add-pill</code></a>
+<a class="l" href="clatch://settings/notifications/pill/01AN4Z07BY79KA1307SR9X4MV3"><b>Изменить напоминание о таблетке</b><code>clatch://settings/notifications/pill/01AN4Z07BY79KA1307SR9X4MV3</code></a>
+
+<h2>Подписка и подарки</h2>
+<a class="l" href="clatch://subscription-landing"><b>Варианты подписки</b><code>clatch://subscription-landing</code></a>
+<a class="l" href="clatch://subscription-landing?openOffersSubscriptionId=level1"><b>Выбранное предложение</b><code>clatch://subscription-landing?openOffersSubscriptionId=level1</code></a>
+<a class="l" href="clatch://subscription-longread?subscriptionId=level1"><b>Описание подписки</b><code>clatch://subscription-longread?subscriptionId=level1</code></a>
+<a class="l" href="clatch://subscription"><b>Моя подписка</b><code>clatch://subscription</code></a>
+<a class="l" href="clatch://subscription/settings"><b>Настройки подписки</b><code>clatch://subscription/settings</code></a>
+<a class="l" href="clatch://subscription/remove?subscriptionTitle=Clatch+Plus"><b>Экран отписки</b><code>clatch://subscription/remove?subscriptionTitle=Clatch+Plus</code></a>
+<a class="l" href="clatch://settings/gifts"><b>Подарки</b><code>clatch://settings/gifts</code></a>
+
+<h2>Персонажи</h2>
+<a class="l" href="clatch://virtual-friend/community"><b>Все персонажи</b><code>clatch://virtual-friend/community</code></a>
+<a class="l" href="clatch://virtual-friend/onboarding-community"><b>Знакомство с персонажами</b><code>clatch://virtual-friend/onboarding-community</code></a>
+<a class="l" href="clatch://virtual-friend/onboarding"><b>Знакомство с Клашей</b><code>clatch://virtual-friend/onboarding</code></a>
+<a class="l" href="clatch://virtual-friend/chat/clasha"><b>Чат с Клашей</b><code>clatch://virtual-friend/chat/clasha</code></a>
+<a class="l" href="clatch://virtual-friend/chat/clasha/setting"><b>Настройки чата</b><code>clatch://virtual-friend/chat/clasha/setting</code></a>
+<a class="l" href="clatch://virtual-friend/chat/clasha/setting/theme"><b>Тема чата</b><code>clatch://virtual-friend/chat/clasha/setting/theme</code></a>
+<a class="l" href="clatch://virtual-friend"><b>Клаша (старая ссылка)</b><code>clatch://virtual-friend</code></a>
+<a class="l" href="clatch://virtual-friend-onboarding"><b>Знакомство с Клашей (старая ссылка)</b><code>clatch://virtual-friend-onboarding</code></a>
+
+<h2>Страница останется открытой</h2>
+<p class="hint">Ожидание: WebView не закрывается, остаёмся на этой странице.</p>
+<a class="l" href="clatch://unknown-route"><b>Неизвестный экран</b><code>clatch://unknown-route</code></a>
+<a class="l" href="clatch://longreads/article/abc"><b>Неверный номер статьи</b><code>clatch://longreads/article/abc</code></a>
+<a class="l" href="clatch://longreads/article"><b>Нет номера статьи</b><code>clatch://longreads/article</code></a>
+<a class="l" href="clatch://settings/profile/out?recordId=sample"><b>Недостаточно данных профиля</b><code>clatch://settings/profile/out?recordId=sample</code></a>
+<a class="l" href="clatch:calendar"><b>Нет двух косых черт</b><code>clatch:calendar</code></a>
+<p class="hint" style="margin-top:12px">Календарь внутри iframe: тапнуть ссылку в рамке ниже.</p>
+<iframe srcdoc="<a href='clatch://calendar' style='font:16px sans-serif;color:#8e2457'>Календарь внутри iframe — clatch://calendar</a>"></iframe>
+
+<h2>Веб-ссылки</h2>
+<p class="hint">Ожидание: открываются внутри WebView.</p>
+<a class="l" href="https://example.com/"><b>Обычная веб-страница</b><code>https://example.com/</code></a>
+<a class="l" href="https://clatch.onelink.me/ykuz/33qyeo60?deep_link_value=/longreads/article/77396"><b>OneLink из спецификации</b><code>https://clatch.onelink.me/ykuz/33qyeo60?deep_link_value=/longreads/article/77396</code></a>
+</body>
+</html>
